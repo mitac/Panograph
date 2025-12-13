@@ -3,8 +3,12 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.panograph.db</groupId>
   <artifactId>Panograph</artifactId>
-  <packaging>war</packaging>
-  <version>1.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+    <modules>
+        <module>core</module>
+        <module>storage</module>
+    </modules>
+    <version>1.0-SNAPSHOT</version>
   <name>Panograph Maven Webapp</name>
   <url>http://maven.apache.org</url>
   <dependencies>
